@@ -1,0 +1,96 @@
+/* ===== Общий стиль ===== */
+
+body {
+    font-family: Verdana, sans-serif;
+    font-size: 17px;
+    margin: 0;
+    background-color: #eef2f7;
+    color: #1f1f1f;
+}
+
+/* ===== Header ===== */
+
+header {
+    background-color: #4a6fa5;
+    padding: 30px;
+}
+
+/* ===== Заголовок ===== */
+
+h1 {
+    text-align: center;
+    color: white;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+/* ===== Navigation ===== */
+
+nav {
+    display: inline-block;
+    width: 80%;
+    background-color: #6b8fc2;
+    padding: 12px;
+}
+
+/* Commented out li styling as required */
+
+/*
+li {
+    display: inline-block;
+    width: 150px;
+    text-align: center;
+    color: white;
+}
+*/
+
+nav img {
+    width: 10%;
+}
+
+/* ===== Main Block ===== */
+
+main {
+    background-color: white;
+    padding: 35px;
+    font-size: 17px;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+/* Grid class */
+
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: center;
+    align-items: start;
+    row-gap: 20px;
+}
+
+.grid img {
+    width: 100%;
+}
+
+/* Flex class */
+
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+/* Paragraph */
+
+p {
+    line-height: 1.7;
+}
+
+/* Footer */
+
+footer {
+    background-color: #4a6fa5;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
